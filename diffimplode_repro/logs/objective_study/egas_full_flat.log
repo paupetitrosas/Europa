@@ -1,0 +1,11 @@
+egas_full_flat: s = 1.0000, R_out = 400.0 um, M_ice = 9.020 ug, factor 3.92925e-10
+[      2s] stage 1: t_stop 1.364 ns, n_t 9667, budget 250
+   L-BFGS-B: STOP: TOTAL NO. OF F,G EVALUATIONS EXCEEDS LIMIT after 251 evals, best score 1.0624
+[    198s] stage 2: t_stop 1.456 ns, n_t 21130, budget 200
+   L-BFGS-B: STOP: TOTAL NO. OF F,G EVALUATIONS EXCEEDS LIMIT after 201 evals, best score 1.1028
+[    738s] stage 3: t_stop 1.487 ns, n_t 21460, budget 250
+   L-BFGS-B: STOP: TOTAL NO. OF F,G EVALUATIONS EXCEEDS LIMIT after 251 evals, best score 1.1178
+[   1611s] stage 4: t_stop 1.521 ns, n_t 24162, budget 200
+   L-BFGS-B: CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH after 172 evals, best score 1.1226
+   L-BFGS-B: STOP: TOTAL NO. OF F,G EVALUATIONS EXCEEDS LIMIT after 29 evals, best score 1.1226
+done: 904 evaluations, best score 1.1226 at epoch 904

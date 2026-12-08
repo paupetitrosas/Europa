@@ -1,0 +1,39 @@
+rhor_full_flat: s = 1.0000, R_out = 400.0 um, M_ice = 9.020 ug, factor 2.14498
+[      2s] stage 1: t_stop 1.364 ns, n_t 9667, budget 250
+   restart stage (burn approaching t_stop) after 30 evals
+[     33s] stage 1: t_stop 1.633 ns, n_t 11542, budget 220
+   restart stage (burn approaching t_stop) after 39 evals
+[     75s] stage 1: t_stop 1.887 ns, n_t 14325, budget 181
+   restart stage (burn approaching t_stop) after 14 evals
+[     99s] stage 1: t_stop 2.163 ns, n_t 14680, budget 167
+   restart stage (burn approaching t_stop) after 20 evals
+[    130s] stage 1: t_stop 2.520 ns, n_t 15090, budget 147
+   restart stage (burn approaching t_stop) after 18 evals
+[    159s] stage 1: t_stop 2.804 ns, n_t 15202, budget 129
+   restart stage (burn approaching t_stop) after 17 evals
+[    187s] stage 1: t_stop 3.057 ns, n_t 15980, budget 112
+   restart stage (burn approaching t_stop) after 16 evals
+[    214s] stage 1: t_stop 3.325 ns, n_t 16440, budget 96
+   restart stage (burn approaching t_stop) after 13 evals
+[    240s] stage 1: t_stop 3.631 ns, n_t 17320, budget 83
+   restart stage (burn approaching t_stop) after 18 evals
+[    275s] stage 1: t_stop 3.937 ns, n_t 18202, budget 65
+   restart stage (burn approaching t_stop) after 43 evals
+[    346s] stage 1: t_stop 4.110 ns, n_t 18970, budget 22
+   restart stage (burn approaching t_stop) after 15 evals
+[    378s] stage 1: t_stop 4.229 ns, n_t 18817, budget 7
+   L-BFGS-B: STOP: TOTAL NO. OF F,G EVALUATIONS EXCEEDS LIMIT after 11 evals, best score 1.4267
+[    405s] stage 2: t_stop 4.263 ns, n_t 32337, budget 200
+   restart stage (burn approaching t_stop) after 22 evals
+[    501s] stage 2: t_stop 4.465 ns, n_t 32550, budget 178
+   restart stage (burn approaching t_stop) after 92 evals
+[    914s] stage 2: t_stop 4.717 ns, n_t 33655, budget 86
+   L-BFGS-B: STOP: TOTAL NO. OF F,G EVALUATIONS EXCEEDS LIMIT after 88 evals, best score 1.4858
+[   1375s] stage 3: t_stop 4.922 ns, n_t 35562, budget 250
+   L-BFGS-B: CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH after 168 evals, best score 1.4901
+   L-BFGS-B: CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH after 14 evals, best score 1.4901
+   L-BFGS-B: CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH after 19 evals, best score 1.4901
+[   2615s] stage 4: t_stop 4.906 ns, n_t 35405, budget 200
+   L-BFGS-B: ABNORMAL:  after 17 evals, best score 1.4901
+   L-BFGS-B: ABNORMAL:  after 17 evals, best score 1.4901
+done: 691 evaluations, best score 1.4901 at epoch 657
