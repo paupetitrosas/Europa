@@ -1,0 +1,26 @@
+chi_full_flat: s = 1.0000, R_out = 400.0 um, M_ice = 9.020 ug, factor 1
+[      4s] stage 1: t_stop 1.364 ns, n_t 9667, budget 250
+   restart stage (burn approaching t_stop) after 161 evals
+[    241s] stage 1: t_stop 1.614 ns, n_t 14835, budget 89
+   L-BFGS-B: STOP: TOTAL NO. OF F,G EVALUATIONS EXCEEDS LIMIT after 90 evals, best score 0.7231
+[    427s] stage 2: t_stop 1.776 ns, n_t 31762, budget 200
+   restart stage (burn approaching t_stop) after 76 evals
+[    904s] stage 2: t_stop 2.030 ns, n_t 33180, budget 124
+   restart stage (burn approaching t_stop) after 93 evals
+[   1495s] stage 2: t_stop 2.281 ns, n_t 34020, budget 31
+   L-BFGS-B: STOP: TOTAL NO. OF F,G EVALUATIONS EXCEEDS LIMIT after 32 evals, best score 0.8064
+[   1711s] stage 3: t_stop 2.289 ns, n_t 35962, budget 250
+   restart stage (burn approaching t_stop) after 105 evals
+[   2457s] stage 3: t_stop 2.541 ns, n_t 40210, budget 145
+   restart stage (burn approaching t_stop) after 48 evals
+[   2835s] stage 3: t_stop 2.739 ns, n_t 41042, budget 97
+   restart stage (burn approaching t_stop) after 51 evals
+[   3200s] stage 3: t_stop 2.984 ns, n_t 41672, budget 46
+   L-BFGS-B: STOP: TOTAL NO. OF F,G EVALUATIONS EXCEEDS LIMIT after 62 evals, best score 0.9948
+[   3593s] stage 4: t_stop 3.073 ns, n_t 42090, budget 200
+   restart stage (burn approaching t_stop) after 96 evals
+[   4136s] stage 4: t_stop 3.335 ns, n_t 42840, budget 104
+   restart stage (burn approaching t_stop) after 47 evals
+[   4405s] stage 4: t_stop 3.398 ns, n_t 42900, budget 57
+   L-BFGS-B: STOP: TOTAL NO. OF F,G EVALUATIONS EXCEEDS LIMIT after 58 evals, best score 0.9995
+done: 919 evaluations, best score 0.9995 at epoch 919

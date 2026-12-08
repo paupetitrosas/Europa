@@ -1,0 +1,50 @@
+rhor_tenth: s = 0.4642, R_out = 185.7 um, M_ice = 0.902 ug, factor 4.39175
+[      4s] stage 1: t_stop 0.819 ns, n_t 10082, budget 250
+   restart stage (burn approaching t_stop) after 28 evals
+[     58s] stage 1: t_stop 0.945 ns, n_t 14257, budget 222
+   restart stage (burn approaching t_stop) after 12 evals
+[     93s] stage 1: t_stop 1.070 ns, n_t 15080, budget 210
+   restart stage (burn approaching t_stop) after 12 evals
+[    131s] stage 1: t_stop 1.191 ns, n_t 15135, budget 198
+   restart stage (burn approaching t_stop) after 13 evals
+[    172s] stage 1: t_stop 1.352 ns, n_t 15995, budget 185
+   restart stage (burn approaching t_stop) after 11 evals
+[    208s] stage 1: t_stop 1.472 ns, n_t 16065, budget 174
+   restart stage (burn approaching t_stop) after 12 evals
+[    245s] stage 1: t_stop 1.669 ns, n_t 17305, budget 162
+   restart stage (burn approaching t_stop) after 12 evals
+[    283s] stage 1: t_stop 1.789 ns, n_t 17735, budget 150
+   restart stage (burn approaching t_stop) after 11 evals
+[    322s] stage 1: t_stop 1.915 ns, n_t 18390, budget 139
+   restart stage (burn approaching t_stop) after 12 evals
+[    364s] stage 1: t_stop 1.980 ns, n_t 18627, budget 127
+   restart stage (burn approaching t_stop) after 14 evals
+[    412s] stage 1: t_stop 2.121 ns, n_t 19347, budget 113
+   restart stage (burn approaching t_stop) after 10 evals
+[    453s] stage 1: t_stop 2.247 ns, n_t 19975, budget 103
+   restart stage (burn approaching t_stop) after 14 evals
+[    507s] stage 1: t_stop 2.354 ns, n_t 20577, budget 89
+   restart stage (burn approaching t_stop) after 14 evals
+[    560s] stage 1: t_stop 2.537 ns, n_t 21590, budget 75
+   restart stage (burn approaching t_stop) after 17 evals
+[    624s] stage 1: t_stop 2.633 ns, n_t 21922, budget 58
+   restart stage (burn approaching t_stop) after 30 evals
+[    727s] stage 1: t_stop 2.734 ns, n_t 22450, budget 28
+   L-BFGS-B: STOP: TOTAL NO. OF F,G EVALUATIONS EXCEEDS LIMIT after 30 evals, best score 1.4057
+[    829s] stage 2: t_stop 2.749 ns, n_t 35302, budget 200
+   restart stage (burn approaching t_stop) after 17 evals
+[    950s] stage 2: t_stop 2.826 ns, n_t 35635, budget 183
+   restart stage (burn approaching t_stop) after 18 evals
+[   1077s] stage 2: t_stop 2.920 ns, n_t 36147, budget 165
+   restart stage (burn approaching t_stop) after 28 evals
+[   1276s] stage 2: t_stop 3.009 ns, n_t 36630, budget 137
+   L-BFGS-B: CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH after 41 evals, best score 1.4473
+   L-BFGS-B: ABNORMAL:  after 18 evals, best score 1.4473
+[   1646s] stage 3: t_stop 3.027 ns, n_t 38122, budget 250
+   L-BFGS-B: CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH after 192 evals, best score 1.5195
+   L-BFGS-B: CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH after 21 evals, best score 1.5195
+   L-BFGS-B: ABNORMAL:  after 21 evals, best score 1.5195
+[   3113s] stage 4: t_stop 3.112 ns, n_t 37070, budget 200
+   L-BFGS-B: ABNORMAL:  after 20 evals, best score 1.5195
+   L-BFGS-B: ABNORMAL:  after 20 evals, best score 1.5195
+done: 648 evaluations, best score 1.5195 at epoch 583

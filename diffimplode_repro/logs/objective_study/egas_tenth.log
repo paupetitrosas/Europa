@@ -1,0 +1,13 @@
+egas_tenth: s = 0.4642, R_out = 185.7 um, M_ice = 0.902 ug, factor 4.39826e-09
+[      4s] stage 1: t_stop 0.819 ns, n_t 10082, budget 250
+   L-BFGS-B: STOP: TOTAL NO. OF F,G EVALUATIONS EXCEEDS LIMIT after 251 evals, best score 1.0556
+[    342s] stage 2: t_stop 0.730 ns, n_t 25897, budget 200
+   L-BFGS-B: STOP: TOTAL NO. OF F,G EVALUATIONS EXCEEDS LIMIT after 220 evals, best score 1.0746
+[   1351s] stage 3: t_stop 0.740 ns, n_t 24747, budget 250
+   L-BFGS-B: ABNORMAL:  after 225 evals, best score 1.1030
+   L-BFGS-B: CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH after 18 evals, best score 1.1030
+   L-BFGS-B: ABNORMAL:  after 17 evals, best score 1.1030
+[   2499s] stage 4: t_stop 0.747 ns, n_t 25687, budget 200
+   L-BFGS-B: CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH after 42 evals, best score 1.1062
+   L-BFGS-B: STOP: TOTAL NO. OF F,G EVALUATIONS EXCEEDS LIMIT after 160 evals, best score 1.1077
+done: 933 evaluations, best score 1.1077 at epoch 909
