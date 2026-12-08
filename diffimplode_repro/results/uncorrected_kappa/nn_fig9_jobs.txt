@@ -1,0 +1,7 @@
+# Record of the uncorrected-model fine-tuning runs. The files moved to
+# results/uncorrected_kappa/ afterwards; the paths below were updated to match.
+# Rerunning these lines uses the current (corrected) library, not the model of that date.
+--name fig9_pulse1 --family rect --seed 0 --init_params results/uncorrected_kappa/nn/fig7_rect_s0_params_i0240.eqx --iters 300 --lr 1e-4 --decay_steps 300 --lam_ramp 0.1 10 100 --save_params 0 --outdir results/uncorrected_kappa/nn
+--name fig9_pulse2 --family rect --seed 0 --init_params results/uncorrected_kappa/nn/fig7_rect_s0_params_i0210.eqx --iters 300 --lr 1e-4 --decay_steps 300 --lam_ramp 0.1 10 100 --save_params 0 --outdir results/uncorrected_kappa/nn
+--name fig9_pulse3 --family gauss --seed 0 --init_params results/uncorrected_kappa/nn/fig7_gauss_s0_params_i0235.eqx --iters 300 --lr 1e-4 --decay_steps 300 --lam_ramp 0.1 10 100 --save_params 0 --outdir results/uncorrected_kappa/nn
+--name fig9_pulse4 --family picket --seed 0 --init_params results/uncorrected_kappa/nn/fig7_picket_s0_params_i0088.eqx --iters 300 --lr 1e-4 --decay_steps 300 --lam_ramp 0.1 10 100 --save_params 0 --outdir results/uncorrected_kappa/nn

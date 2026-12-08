@@ -1,0 +1,30 @@
+[
+ {
+  "run": "fig7_gauss_s0",
+  "it": 249,
+  "chi": 0.3758734739995695,
+  "E": 27.696393173238235,
+  "params": "results/nn/fig7_gauss_s0_params_i0249.eqx"
+ },
+ {
+  "run": "fig7_gauss_s0",
+  "it": 224,
+  "chi": 0.3690148421533667,
+  "E": 29.54234681203532,
+  "params": "results/nn/fig7_gauss_s0_params_i0224.eqx"
+ },
+ {
+  "run": "fig7_picket_s0",
+  "it": 249,
+  "chi": 0.322754390544527,
+  "E": 29.176161909650837,
+  "params": "results/nn/fig7_picket_s0_params_i0249.eqx"
+ },
+ {
+  "run": "fig7_rect_s0",
+  "it": 249,
+  "chi": 0.2938747183148401,
+  "E": 26.186957201666488,
+  "params": "results/nn/fig7_rect_s0_params_i0249.eqx"
+ }
+]

@@ -1,0 +1,3 @@
+--name lrpilot_picket_s0_lr1e-4 --family picket --seed 0 --init_params results/nn_pretrained/picket_s0_w256_d6.eqx --iters 30 --lr 1e-4 --save_params 0 --outdir results/nn_lrpilot
+--name lrpilot_picket_s0_lr3e-4 --family picket --seed 0 --init_params results/nn_pretrained/picket_s0_w256_d6.eqx --iters 30 --lr 3e-4 --save_params 0 --outdir results/nn_lrpilot
+--name lrpilot_gauss_s0_lr1e-4 --family gauss --seed 0 --init_params results/nn_pretrained/gauss_s0_w256_d6.eqx --iters 30 --lr 1e-4 --save_params 0 --outdir results/nn_lrpilot

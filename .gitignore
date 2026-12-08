@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+notes_private/
+.pre_publication_backup/
+diffimplode_repro/results/_previous/
+diffimplode_repro/results/nn_pretrained/
+diffimplode_repro/results/**/*.eqx
+!diffimplode_repro/results/nn/fig7_gauss_s0_params_i0249.eqx
+!diffimplode_repro/results/nn/fig7_gauss_s0_params_i0224.eqx
+!diffimplode_repro/results/nn/fig7_picket_s0_params_i0249.eqx
+!diffimplode_repro/results/nn/fig7_rect_s0_params_i0249.eqx
+diffimplode_repro/logs/*_queue.log
+.DS_Store
+.ipynb_checkpoints/

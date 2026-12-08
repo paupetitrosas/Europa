@@ -1,0 +1,13 @@
+# Python 3.13 (results in this repository were made with 3.13.13); Linux (see README, Install).
+# Versions used for the results in this repository.
+jax==0.12.1
+jaxlib==0.12.1
+equinox==0.13.8
+optax==0.2.9
+scipy==1.18.1
+numpy==2.5.5
+matplotlib==3.11.2
+pytest==9.2.0
+# Optional, not on PyPI: one Sod test cross-checks against ExactPack and is skipped without it.
+#   pip install "git+https://github.com/lanl/ExactPack@9bacc477eb791e959c9621e771fc7a725db755fa"
+# Optional, GPU pretraining only: jax-cuda12-plugin==0.12.1 jax-cuda12-pjrt==0.12.1

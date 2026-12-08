@@ -1,0 +1,1 @@
+--name probe_lr3e-3_picket --family picket --seed 0 --init_params results/nn_pretrained/picket_s0_w256_d6.eqx --iters 15 --lr 3e-3 --save_params 0 --outdir results/nn_lrprobe_v3

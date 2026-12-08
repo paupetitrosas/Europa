@@ -1,0 +1,15 @@
+[   6.6s] sweep_w4_d6: width 4 depth 6 (145 params), family gauss, pretrain MSE 8.90e-02
+[  45.5s] it 0 chi 0.0401 E/Emax 0.808 Y 2.51e+13 steps 9480 t_end 3.50
+[ 149.8s] it 5 chi 0.0404 E/Emax 0.818 Y 2.57e+13 steps 9495 t_end 3.50
+[ 250.7s] it 10 chi 0.0408 E/Emax 0.827 Y 2.64e+13 steps 9511 t_end 3.50
+[ 351.0s] it 15 chi 0.0412 E/Emax 0.836 Y 2.71e+13 steps 9526 t_end 3.50
+[ 457.3s] it 20 chi 0.0416 E/Emax 0.846 Y 2.78e+13 steps 9541 t_end 3.50
+[ 562.0s] it 25 chi 0.0420 E/Emax 0.856 Y 2.85e+13 steps 9557 t_end 3.50
+[ 664.1s] it 30 chi 0.0424 E/Emax 0.865 Y 2.92e+13 steps 9572 t_end 3.50
+[ 766.5s] it 35 chi 0.0427 E/Emax 0.875 Y 2.99e+13 steps 9587 t_end 3.50
+[ 876.7s] it 40 chi 0.0431 E/Emax 0.885 Y 3.06e+13 steps 9602 t_end 3.50
+[ 987.8s] it 45 chi 0.0435 E/Emax 0.894 Y 3.14e+13 steps 9617 t_end 3.50
+[1097.5s] it 50 chi 0.0439 E/Emax 0.904 Y 3.22e+13 steps 9631 t_end 3.50
+[1205.3s] it 55 chi 0.0443 E/Emax 0.914 Y 3.29e+13 steps 9646 t_end 3.50
+[1295.7s] it 59 chi 0.0446 E/Emax 0.921 Y 3.35e+13 steps 9657 t_end 3.50
+done in 1296s; best chi 0.0446

@@ -1,0 +1,19 @@
+target 9: R_out = 376.3 um, M_ice = 17.78 ug
+[      8s] stage 1: t_stop 1.85 ns, n_t 8000, budget 250
+   L-BFGS-B: CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH after 28 evals, best chi 0.0017
+   L-BFGS-B: CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH after 21 evals, best chi 0.0017
+   L-BFGS-B: CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH after 43 evals, best chi 0.0017
+[    197s] stage 2: t_stop 1.85 ns, n_t 10625, budget 200
+   restart stage (burn approaching t_stop) after 9 evals
+[    252s] stage 2: t_stop 1.94 ns, n_t 10897, budget 191
+   L-BFGS-B: CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH after 45 evals, best chi 0.0022
+   L-BFGS-B: CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH after 17 evals, best chi 0.0022
+   L-BFGS-B: CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH after 17 evals, best chi 0.0022
+[    535s] stage 3: t_stop 1.97 ns, n_t 10972, budget 250
+   L-BFGS-B: ABNORMAL:  after 20 evals, best chi 0.0024
+   L-BFGS-B: ABNORMAL:  after 20 evals, best chi 0.0024
+   L-BFGS-B: ABNORMAL:  after 20 evals, best chi 0.0024
+[    752s] stage 4: t_stop 1.97 ns, n_t 10972, budget 200
+   L-BFGS-B: CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH after 18 evals, best chi 0.0024
+   L-BFGS-B: ABNORMAL:  after 20 evals, best chi 0.0024
+done: 278 evaluations, best chi 0.0024 at epoch 254

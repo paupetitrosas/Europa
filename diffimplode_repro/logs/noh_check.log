@@ -1,0 +1,35 @@
+homologous                         geom 2 N  100  L1 0.3250  plateau 0.9095  r_shock +0.0569  wall 105.062  Ti_min 1.78e-03 eV  dE/E +1.5e-03  steps 4111  bar FAIL
+homologous                         geom 2 N  200  L1 0.1700  plateau 0.9524  r_shock +0.0302  wall 115.080  Ti_min 1.61e-03 eV  dE/E +6.1e-04  steps 5075  bar FAIL
+homologous                         geom 2 N  400  L1 0.0862  plateau 0.9763  r_shock +0.0152  wall 124.699  Ti_min 1.28e-03 eV  dE/E -3.9e-06  steps 6771  bar FAIL
+plain                              geom 2 N  100  L1 0.3164  plateau 0.9062  r_shock +0.0597  wall 0.250  Ti_min 1.78e-03 eV  dE/E +1.5e-03  steps 798  bar FAIL
+plain                              geom 2 N  200  L1 0.1673  plateau 0.9522  r_shock +0.0307  wall 0.255  Ti_min 1.61e-03 eV  dE/E +3.8e-04  steps 1635  bar FAIL
+plain                              geom 2 N  400  L1 0.0852  plateau 0.9764  r_shock +0.0152  wall 0.258  Ti_min 1.28e-03 eV  dE/E -2.0e-04  steps 3323  bar FAIL
+homologous                         geom 3 N  100  L1 0.5918  plateau 0.7689  r_shock +0.0979  wall 6.563  Ti_min 3.27e-03 eV  dE/E +2.0e-03  steps 2985  bar FAIL
+homologous                         geom 3 N  200  L1 0.3765  plateau 0.8686  r_shock +0.0543  wall 18.034  Ti_min 2.91e-03 eV  dE/E +8.7e-04  steps 4758  bar FAIL
+homologous                         geom 3 N  400  L1 0.2050  plateau 0.9296  r_shock +0.0286  wall 54.617  Ti_min 2.27e-03 eV  dE/E +2.4e-04  steps 7395  bar FAIL
+plain                              geom 3 N  100  L1 0.6498  plateau 0.7553  r_shock +0.1038  wall 0.104  Ti_min 3.27e-03 eV  dE/E +2.3e-03  steps 777  bar FAIL
+plain                              geom 3 N  200  L1 0.3780  plateau 0.8659  r_shock +0.0555  wall 0.110  Ti_min 2.91e-03 eV  dE/E +8.1e-04  steps 1634  bar FAIL
+plain                              geom 3 N  400  L1 0.2034  plateau 0.9301  r_shock +0.0283  wall 0.114  Ti_min 2.27e-03 eV  dE/E +9.6e-05  steps 3396  bar FAIL
+controls
+positive: slab, plain              geom 1 N  400  L1 0.0079  plateau 1.0009  r_shock +0.0005  wall 0.599  Ti_min 7.16e-04 eV  dE/E -6.6e-04  steps 3407  bar PASS
+negative: sphere vs cyl. exact     geom 3 N  400  L1 3.2874  plateau 3.7185  r_shock +0.3875  wall 218.469  Ti_min 2.27e-03 eV  dE/E +2.4e-04  steps 7395  bar FAIL
+negative: sphere, C2q = 0          geom 3 N  400  L1 0.5391  plateau 0.8205  r_shock +0.0933  wall 0.066  Ti_min 2.27e-03 eV  dE/E +4.2e-02  steps 4317  bar FAIL
+{
+ "homologous": {
+  "bar_at_400": false,
+  "L1_converges": true,
+  "acceptable": false
+ },
+ "plain": {
+  "bar_at_400": false,
+  "L1_converges": true,
+  "acceptable": false
+ },
+ "homologous_L1_wins_of_3": {
+  "2": 0,
+  "3": 2
+ },
+ "preferred": "mixed",
+ "controls_ok": true
+}
+saved figures/noh.png

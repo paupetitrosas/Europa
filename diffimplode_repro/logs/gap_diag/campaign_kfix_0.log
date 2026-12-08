@@ -1,0 +1,25 @@
+target 0: R_out = 497.5 um, M_ice = 11.31 ug
+[      3s] stage 1: t_stop 1.97 ns, n_t 10282, budget 250
+   L-BFGS-B: STOP: TOTAL NO. OF F,G EVALUATIONS EXCEEDS LIMIT after 251 evals, best chi 0.3321
+[    911s] stage 2: t_stop 1.83 ns, n_t 31377, budget 200
+   restart stage (burn approaching t_stop) after 80 evals
+[   2490s] stage 2: t_stop 2.09 ns, n_t 33252, budget 120
+   restart stage (burn approaching t_stop) after 61 evals
+[   3894s] stage 2: t_stop 2.34 ns, n_t 34007, budget 59
+   L-BFGS-B: STOP: TOTAL NO. OF F,G EVALUATIONS EXCEEDS LIMIT after 60 evals, best chi 0.3868
+[   5413s] stage 3: t_stop 2.57 ns, n_t 37425, budget 250
+   restart stage (burn approaching t_stop) after 72 evals
+[   6938s] stage 3: t_stop 2.77 ns, n_t 40067, budget 178
+   restart stage (burn approaching t_stop) after 58 evals
+[   8361s] stage 3: t_stop 2.96 ns, n_t 40352, budget 120
+   restart stage (burn approaching t_stop) after 66 evals
+[   9841s] stage 3: t_stop 3.21 ns, n_t 41555, budget 54
+   L-BFGS-B: STOP: TOTAL NO. OF F,G EVALUATIONS EXCEEDS LIMIT after 59 evals, best chi 0.4319
+[  11341s] stage 4: t_stop 3.27 ns, n_t 41420, budget 200
+   restart stage (burn approaching t_stop) after 13 evals
+[  11637s] stage 4: t_stop 3.29 ns, n_t 41477, budget 187
+   L-BFGS-B: CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH after 66 evals, best chi 0.4329
+   restart stage (burn approaching t_stop) after 168 evals
+[  14361s] stage 4: t_stop 3.44 ns, n_t 41845, budget 19
+   L-BFGS-B: STOP: TOTAL NO. OF F,G EVALUATIONS EXCEEDS LIMIT after 20 evals, best chi 0.4339
+done: 908 evaluations, best chi 0.4339 at epoch 908

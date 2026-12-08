@@ -1,0 +1,15 @@
+target 15: R_out = 486.3 um, M_ice = 19.30 ug
+[      6s] stage 1: t_stop 2.23 ns, n_t 8180, budget 250
+   L-BFGS-B: CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH after 146 evals, best chi 0.1437
+   L-BFGS-B: STOP: TOTAL NO. OF F,G EVALUATIONS EXCEEDS LIMIT after 114 evals, best chi 0.1440
+[    507s] stage 2: t_stop 1.60 ns, n_t 14080, budget 200
+   L-BFGS-B: CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH after 55 evals, best chi 0.1440
+   L-BFGS-B: CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH after 21 evals, best chi 0.1440
+[    806s] stage 3: t_stop 1.61 ns, n_t 14532, budget 250
+   L-BFGS-B: ABNORMAL:  after 53 evals, best chi 0.1448
+   L-BFGS-B: ABNORMAL:  after 16 evals, best chi 0.1448
+   L-BFGS-B: ABNORMAL:  after 16 evals, best chi 0.1448
+[   1124s] stage 4: t_stop 1.61 ns, n_t 14537, budget 200
+   L-BFGS-B: ABNORMAL:  after 16 evals, best chi 0.1448
+   L-BFGS-B: ABNORMAL:  after 16 evals, best chi 0.1448
+done: 453 evaluations, best chi 0.1448 at epoch 358

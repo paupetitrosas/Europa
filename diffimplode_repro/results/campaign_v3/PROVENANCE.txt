@@ -1,0 +1,1 @@
+Targets 00-04 were run by scripts/gap_campaign.py (results/gap_diag/campaign_kfix/) with settings identical to the v3 library defaults; copied here. Targets 05, 11, 15 were killed by the OOM killer and restarted (partial logs in results/campaign_v3_killed_oom/).

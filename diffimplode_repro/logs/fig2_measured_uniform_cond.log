@@ -1,0 +1,12 @@
+uniform: measured forward limit / own Courant-1 step: [1.443 1.87  1.54  1.54  1.703 1.551 1.932 1.804 1.691 1.295]
+[  124.3s] uniform_cond member 0: 4.0e-08 4.0e-08 4.0e-08 4.0e-08 4.0e-08 4.0e-08 3.9e-08 2.2e+182
+[  209.4s] uniform_cond member 1: 4.7e-08 4.7e-08 4.7e-08 4.7e-08 4.7e-08 4.6e-08 4.6e-08 4.3e+138
+[  290.1s] uniform_cond member 2: 7.1e-08 7.1e-08 7.1e-08 7.1e-08 7.1e-08 7.0e-08 7.0e-08 1.0e+172
+[  371.4s] uniform_cond member 3: 4.1e-08 4.1e-08 4.1e-08 4.1e-08 4.1e-08 4.1e-08 4.0e-08 3.8e+116
+[  451.4s] uniform_cond member 4: 4.0e-08 4.0e-08 4.0e-08 4.0e-08 4.0e-08 4.0e-08 4.0e-08 1.1e+75
+[  544.2s] uniform_cond member 5: 3.8e-08 3.8e-08 3.8e-08 3.8e-08 3.8e-08 3.8e-08 3.7e-08 3.7e-08
+[  620.4s] uniform_cond member 6: 6.2e-08 6.2e-08 6.2e-08 6.2e-08 6.2e-08 6.2e-08 6.1e-08 4.8e+66
+[  692.5s] uniform_cond member 7: 4.8e-08 4.8e-08 4.8e-08 4.8e-08 4.8e-08 4.8e-08 4.7e-08 2.4e+156
+[  761.0s] uniform_cond member 8: 4.7e-08 4.7e-08 4.7e-08 4.7e-08 4.7e-08 4.7e-08 4.6e-08 2.8e+124
+[  848.6s] uniform_cond member 9: 5.4e-08 5.4e-08 5.4e-08 5.4e-08 5.4e-08 5.4e-08 5.3e-08 1.5e+42
+saved results/fig2_measured_uniform_cond.npz

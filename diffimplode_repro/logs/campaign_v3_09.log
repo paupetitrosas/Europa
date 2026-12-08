@@ -1,0 +1,10 @@
+target 9: R_out = 376.3 um, M_ice = 17.78 ug
+[     13s] stage 1: t_stop 2.12 ns, n_t 11350, budget 250
+   L-BFGS-B: STOP: TOTAL NO. OF F,G EVALUATIONS EXCEEDS LIMIT after 251 evals, best chi 0.1994
+[   1152s] stage 2: t_stop 2.02 ns, n_t 22785, budget 200
+   L-BFGS-B: STOP: TOTAL NO. OF F,G EVALUATIONS EXCEEDS LIMIT after 201 evals, best chi 0.2359
+[   4013s] stage 3: t_stop 2.18 ns, n_t 24282, budget 250
+   L-BFGS-B: STOP: TOTAL NO. OF F,G EVALUATIONS EXCEEDS LIMIT after 251 evals, best chi 0.3353
+[   7162s] stage 4: t_stop 2.30 ns, n_t 24647, budget 200
+   L-BFGS-B: STOP: TOTAL NO. OF F,G EVALUATIONS EXCEEDS LIMIT after 201 evals, best chi 0.3519
+done: 904 evaluations, best chi 0.3519 at epoch 903

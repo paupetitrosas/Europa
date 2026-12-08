@@ -1,0 +1,12 @@
+[   5.9s] gauss s0 w4 d2: 65 params, MSE 5.68e-03
+[   9.1s] gauss s0 w4 d4: 105 params, MSE 1.42e-03
+[  11.9s] gauss s0 w4 d6: 145 params, MSE 8.90e-02
+[  26.6s] gauss s0 w16 d2: 449 params, MSE 1.93e-04
+[  40.0s] gauss s0 w16 d4: 993 params, MSE 8.81e-06
+[  55.2s] gauss s0 w16 d6: 1537 params, MSE 8.46e-06
+[  71.9s] gauss s0 w64 d2: 4865 params, MSE 2.86e-06
+[  94.8s] gauss s0 w64 d4: 13185 params, MSE 3.16e-07
+[ 128.6s] gauss s0 w64 d6: 21505 params, MSE 3.14e-07
+[ 229.1s] gauss s0 w256 d2: 68609 params, MSE 1.05e-06
+[ 496.6s] gauss s0 w256 d4: 200193 params, MSE 1.13e-07
+[1021.0s] gauss s0 w256 d6: 331777 params, MSE 3.86e-08

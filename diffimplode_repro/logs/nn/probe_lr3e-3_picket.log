@@ -1,0 +1,6 @@
+[  10.0s] probe_lr3e-3_picket: width 256 depth 6 (331777 params), family picket, pretrain MSE 7.38e-05
+[  70.0s] it 0 chi 0.2737 E/Emax 1.207 Y 1.18e+15 steps 11025 t_end 3.50
+[ 172.3s] it 5 chi 0.1008 E/Emax 3.500 Y 4.20e+14 steps 12660 t_end 3.50
+[ 270.6s] it 10 chi 0.1008 E/Emax 3.500 Y 4.20e+14 steps 12660 t_end 3.50
+[ 347.8s] it 14 chi 0.1008 E/Emax 3.500 Y 4.20e+14 steps 12660 t_end 3.50
+done in 348s; best chi 0.2737

@@ -1,0 +1,22 @@
+[   1.1s] epoch 0 loss 2.9835e-01
+[  33.8s] epoch 500 loss 6.6176e-04
+[  67.0s] epoch 1000 loss 1.9245e-04
+[  99.1s] epoch 1500 loss 1.2528e-04
+[ 133.6s] epoch 2000 loss 9.0895e-05
+[ 168.1s] epoch 2500 loss 7.2720e-05
+[ 203.1s] epoch 3000 loss 6.6354e-05
+[ 237.7s] epoch 3500 loss 6.1829e-05
+[ 268.9s] epoch 4000 loss 5.8377e-05
+[ 298.6s] epoch 4500 loss 5.5554e-05
+[ 331.5s] epoch 5000 loss 5.3107e-05
+[ 364.7s] epoch 5500 loss 5.0894e-05
+[ 399.1s] epoch 6000 loss 4.8853e-05
+[ 432.6s] epoch 6500 loss 4.6889e-05
+[ 465.7s] epoch 7000 loss 4.4990e-05
+[ 498.4s] epoch 7500 loss 4.9303e-05
+[ 530.5s] epoch 8000 loss 3.7233e-05
+[ 564.1s] epoch 8500 loss 3.4458e-05
+[ 598.3s] epoch 9000 loss 3.2274e-05
+[ 631.5s] epoch 9500 loss 3.0435e-05
+true-IC MSE 4.5818e-05; lowest-loss epoch 9999 loss 2.8826e-05 MSE 2.8824e-05
+saved results/fig3.npz

@@ -1,0 +1,6 @@
+[   8.9s] sweep_w64_d6: width 64 depth 6 (21505 params), family gauss, pretrain MSE 3.14e-07
+[  45.9s] it 0 chi 0.0410 E/Emax 0.665 Y 2.22e+14 steps 10297 t_end 3.50
+[ 150.4s] it 5 chi 0.1406 E/Emax 1.528 Y 6.34e+14 steps 12781 t_end 3.50
+[ 256.6s] it 10 chi 0.2050 E/Emax 0.929 Y 8.94e+14 steps 11484 t_end 3.50
+chi exceeded 0.2 at iteration 10
+done in 257s; best chi 0.2050

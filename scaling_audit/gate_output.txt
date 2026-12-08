@@ -1,0 +1,46 @@
+[FAIL] G1 60 MA design: outside tolerance: {'h_mm': (18.0423, 18.3)}
+[FAIL] G2 fitted exponents: outside +-0.01: {'Bz0': 0.6781}
+[FAIL] G2 derived exponents: outside +-0.02: {'BR': 0.875, 'Y': 6.039, 'Yhat': 5.503, 'chi': 3.503}
+      I_star           computed      24.55   printed 24.5     reproduces
+      c1               computed     0.6571   printed 0.66     reproduces
+      c2               computed      1.235   printed 1.23     reproduces
+      c3               computed    0.01207   printed 0.01     reproduces
+      c4               computed      548.7   printed 549      reproduces
+      c5               computed      1.715   printed 1.71     reproduces
+      c6               computed     0.1372   printed 0.14     reproduces
+      Pi               computed      5.588   printed 5.55     reproduces
+      Phi              computed    0.01489   printed 0.014    OUTSIDE TOLERANCE
+      Lambda           computed      0.614   printed 0.614    reproduces
+      Sigma            computed  0.0003221   printed 0.00032  reproduces
+      Psi              computed      14.32   printed 14.23    reproduces
+      Ups_alpha stag   computed    0.04386   printed 0.07     OUTSIDE TOLERANCE
+      Ups_rad pre      computed   0.007659   printed 0.008    reproduces
+      Ups_rad stag     computed     0.2283   printed 0.23     reproduces
+      Ups_c pre        computed    0.01942   printed 0.02     reproduces
+      Ups_c stag       computed       1.08   printed 1.08     reproduces
+      Ups_end pre      computed    0.05422   printed 0.06     OUTSIDE TOLERANCE
+      Ups_end stag     computed     0.1039   printed 0.11     OUTSIDE TOLERANCE
+      R/ell_alpha      computed    0.05158   printed 0.05     reproduces
+      R/gyro_alpha     computed      1.509   printed 1.48     reproduces
+      x_alpha          computed     0.3277   printed 0.32     OUTSIDE TOLERANCE
+      eta_alpha        computed     0.2753   printed 0.27     reproduces
+      x_e pre          computed     0.2687   printed 0.28     OUTSIDE TOLERANCE
+      x_e stag         computed      57.95   printed 58       reproduces
+[FAIL] G3 Paper I Table I: 19/25 entries reproduce; outside: ['Phi', 'Ups_alpha stag', 'Ups_end pre', 'Ups_end stag', 'x_alpha', 'x_e pre']
+        60 MA, t_phi x1.0 :  39.9 digits at dps=40,  80.0 at dps=80
+        10 MA, t_phi x1.0 :  40.0 digits at dps=40,  80.0 at dps=80
+         7 MA, t_phi x1.0 :  40.0 digits at dps=40,  80.0 at dps=80
+         4 MA, t_phi x1.0 :  40.0 digits at dps=40,  80.0 at dps=80
+         2 MA, t_phi x1.0 :  40.0 digits at dps=40,  80.0 at dps=80
+         1 MA, t_phi x1.0 :  40.0 digits at dps=40,  80.0 at dps=80
+         4 MA, t_phi x0.5 :  40.0 digits at dps=40,  80.0 at dps=80
+         4 MA, t_phi x0.25:  40.0 digits at dps=40,  80.0 at dps=80
+         2 MA, t_phi x0.1 :  40.0 digits at dps=40,  80.0 at dps=80
+        20 MA, t_phi x4.0 :  40.0 digits at dps=40,  80.0 at dps=80
+[PASS] G4 definitions vs closed forms: min digits 39.9 / 80 (need 25 / 55)
+[PASS] G5a negative control (density exponent 0.66): agreement collapses to 2.1 digits
+[PASS] G5b negative control (gamma 1.923 in G1): G1 rejects it: {'AR': (2.5795, 3.1), 'E_pre': (37.3636, 34.0), 'rho0_mg': (4.448, 4.1), 'h_mm': (19.7691, 18.3), 'Bz0': (46.97, 30.0)}
+[PASS] G6a reactivity vs Bosch-Hale Table VIII: all within 1%
+[FAIL] G6b Paper I power law, 2-8 keV: max deviation 24.5%
+
+VERDICT: OPEN (see FAIL lines)

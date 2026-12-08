@@ -1,0 +1,63 @@
+[   7.8s] fig9_pulse2: width 256 depth 6 (331777 params), family gauss, pretrain MSE nan
+[  49.5s] it 0 chi 0.3690 E/Emax 1.182 Y 1.95e+15 steps 13667 t_end 3.50
+[ 150.4s] it 5 chi 0.3729 E/Emax 1.088 Y 1.98e+15 steps 13669 t_end 3.50
+[ 245.4s] it 10 chi 0.3767 E/Emax 1.025 Y 1.99e+15 steps 13690 t_end 3.50
+[ 340.6s] it 15 chi 0.3805 E/Emax 1.004 Y 2.02e+15 steps 13718 t_end 3.50
+[ 433.0s] it 20 chi 0.3830 E/Emax 0.994 Y 2.03e+15 steps 13755 t_end 3.50
+[ 528.6s] it 25 chi 0.3851 E/Emax 0.987 Y 2.03e+15 steps 13790 t_end 3.50
+[ 622.2s] it 30 chi 0.3872 E/Emax 0.976 Y 2.03e+15 steps 13817 t_end 3.50
+[ 713.5s] it 35 chi 0.3891 E/Emax 0.974 Y 2.03e+15 steps 13845 t_end 3.50
+[ 806.4s] it 40 chi 0.3909 E/Emax 0.982 Y 2.04e+15 steps 13876 t_end 3.50
+[ 897.9s] it 45 chi 0.3926 E/Emax 0.984 Y 2.04e+15 steps 13891 t_end 3.50
+[ 993.3s] it 50 chi 0.3939 E/Emax 0.990 Y 2.05e+15 steps 13900 t_end 3.50
+[1087.3s] it 55 chi 0.3949 E/Emax 1.002 Y 2.05e+15 steps 13915 t_end 3.50
+[1181.9s] it 60 chi 0.3958 E/Emax 1.000 Y 2.04e+15 steps 13911 t_end 3.50
+[1276.3s] it 65 chi 0.3965 E/Emax 1.000 Y 2.03e+15 steps 13893 t_end 3.50
+[1372.6s] it 70 chi 0.3972 E/Emax 1.003 Y 2.03e+15 steps 13881 t_end 3.50
+[1468.8s] it 75 chi 0.3978 E/Emax 1.000 Y 2.03e+15 steps 13879 t_end 3.50
+[1561.8s] it 80 chi 0.3983 E/Emax 1.001 Y 2.02e+15 steps 13878 t_end 3.50
+[1653.4s] it 85 chi 0.3988 E/Emax 1.000 Y 2.02e+15 steps 13872 t_end 3.50
+[1745.8s] it 90 chi 0.3994 E/Emax 1.001 Y 2.02e+15 steps 13865 t_end 3.50
+[1840.3s] it 95 chi 0.4000 E/Emax 1.001 Y 2.01e+15 steps 13883 t_end 3.50
+[1933.2s] it 100 chi 0.4006 E/Emax 1.000 Y 2.01e+15 steps 13910 t_end 3.50
+[2026.1s] it 105 chi 0.4010 E/Emax 1.002 Y 2.00e+15 steps 13927 t_end 3.50
+[2119.6s] it 110 chi 0.4014 E/Emax 0.991 Y 2.00e+15 steps 13944 t_end 3.50
+[2209.1s] it 115 chi 0.4018 E/Emax 0.995 Y 1.99e+15 steps 13973 t_end 3.50
+[2300.8s] it 120 chi 0.4021 E/Emax 0.991 Y 1.99e+15 steps 14000 t_end 3.50
+[2394.6s] it 125 chi 0.4024 E/Emax 0.997 Y 1.98e+15 steps 14007 t_end 3.50
+[2486.5s] it 130 chi 0.4027 E/Emax 1.000 Y 1.97e+15 steps 14001 t_end 3.50
+[2580.2s] it 135 chi 0.4030 E/Emax 1.002 Y 1.97e+15 steps 14017 t_end 3.50
+[2674.1s] it 140 chi 0.4032 E/Emax 0.999 Y 1.97e+15 steps 14027 t_end 3.50
+[2767.2s] it 145 chi 0.4034 E/Emax 0.996 Y 1.97e+15 steps 14003 t_end 3.50
+[2863.3s] it 150 chi 0.4036 E/Emax 1.001 Y 1.96e+15 steps 14009 t_end 3.50
+[2958.2s] it 155 chi 0.4038 E/Emax 0.999 Y 1.96e+15 steps 14007 t_end 3.50
+[3049.1s] it 160 chi 0.4039 E/Emax 0.999 Y 1.96e+15 steps 14021 t_end 3.50
+[3139.0s] it 165 chi 0.4040 E/Emax 0.999 Y 1.96e+15 steps 14017 t_end 3.50
+[3229.7s] it 170 chi 0.4041 E/Emax 1.001 Y 1.96e+15 steps 14017 t_end 3.50
+[3321.0s] it 175 chi 0.4043 E/Emax 0.999 Y 1.96e+15 steps 14017 t_end 3.50
+[3411.0s] it 180 chi 0.4044 E/Emax 1.000 Y 1.95e+15 steps 14017 t_end 3.50
+[3501.2s] it 185 chi 0.4044 E/Emax 1.000 Y 1.95e+15 steps 14016 t_end 3.50
+[3590.3s] it 190 chi 0.4045 E/Emax 1.000 Y 1.95e+15 steps 14015 t_end 3.50
+[3682.7s] it 195 chi 0.4046 E/Emax 1.000 Y 1.95e+15 steps 14014 t_end 3.50
+[3772.0s] it 200 chi 0.4047 E/Emax 1.000 Y 1.95e+15 steps 14012 t_end 3.50
+[3861.1s] it 205 chi 0.4047 E/Emax 1.000 Y 1.95e+15 steps 14010 t_end 3.50
+[3953.3s] it 210 chi 0.4048 E/Emax 1.000 Y 1.95e+15 steps 14008 t_end 3.50
+[4047.4s] it 215 chi 0.4048 E/Emax 1.000 Y 1.95e+15 steps 14007 t_end 3.50
+[4140.3s] it 220 chi 0.4049 E/Emax 1.000 Y 1.95e+15 steps 14005 t_end 3.50
+[4230.7s] it 225 chi 0.4049 E/Emax 1.000 Y 1.94e+15 steps 14003 t_end 3.50
+[4322.1s] it 230 chi 0.4049 E/Emax 1.000 Y 1.94e+15 steps 14001 t_end 3.50
+[4413.6s] it 235 chi 0.4049 E/Emax 1.000 Y 1.94e+15 steps 13999 t_end 3.50
+[4502.2s] it 240 chi 0.4050 E/Emax 1.000 Y 1.94e+15 steps 13997 t_end 3.50
+[4591.0s] it 245 chi 0.4050 E/Emax 1.000 Y 1.94e+15 steps 13995 t_end 3.50
+[4680.5s] it 250 chi 0.4050 E/Emax 1.000 Y 1.94e+15 steps 13994 t_end 3.50
+[4769.1s] it 255 chi 0.4050 E/Emax 1.000 Y 1.94e+15 steps 13993 t_end 3.50
+[4860.0s] it 260 chi 0.4050 E/Emax 1.000 Y 1.94e+15 steps 13992 t_end 3.50
+[4952.7s] it 265 chi 0.4050 E/Emax 1.000 Y 1.94e+15 steps 13991 t_end 3.50
+[5041.2s] it 270 chi 0.4050 E/Emax 1.000 Y 1.94e+15 steps 13990 t_end 3.50
+[5129.6s] it 275 chi 0.4050 E/Emax 1.000 Y 1.94e+15 steps 13990 t_end 3.50
+[5219.0s] it 280 chi 0.4050 E/Emax 1.000 Y 1.94e+15 steps 13990 t_end 3.50
+[5307.9s] it 285 chi 0.4050 E/Emax 1.000 Y 1.94e+15 steps 13989 t_end 3.50
+[5398.3s] it 290 chi 0.4050 E/Emax 1.000 Y 1.94e+15 steps 13989 t_end 3.50
+[5484.6s] it 295 chi 0.4050 E/Emax 1.000 Y 1.94e+15 steps 13989 t_end 3.50
+[5555.2s] it 299 chi 0.4050 E/Emax 1.000 Y 1.94e+15 steps 13989 t_end 3.50
+done in 5555s; best chi 0.4050

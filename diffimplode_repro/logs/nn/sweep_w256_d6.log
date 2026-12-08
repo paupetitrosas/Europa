@@ -1,0 +1,5 @@
+[   8.4s] sweep_w256_d6: width 256 depth 6 (331777 params), family gauss, pretrain MSE 3.86e-08
+[  42.4s] it 0 chi 0.0401 E/Emax 0.665 Y 2.44e+14 steps 10330 t_end 3.50
+[ 130.1s] it 5 chi 0.1620 E/Emax 1.742 Y 6.87e+14 steps 12317 t_end 3.50
+chi exceeded 0.2 at iteration 8
+done in 179s; best chi 0.2086

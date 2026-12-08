@@ -1,0 +1,3 @@
+[   4.8s] lrpilot_picket_s0_lr3e-4: width 256 depth 6 (331777 params), family picket, pretrain MSE 7.38e-05
+[  30.3s] it 0 chi 0.2367 E/Emax 1.207 Y 5.23e+14 steps 9655 t_end 3.50
+[  89.4s] it 5 chi 0.1452 E/Emax 1.587 Y 4.03e+14 steps 8642 t_end 3.50

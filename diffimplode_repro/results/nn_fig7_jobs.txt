@@ -1,0 +1,3 @@
+--name fig7_picket_s0 --family picket --seed 0 --init_params results/nn_pretrained/picket_s0_w256_d6.eqx --iters 250 --lr 1e-4 --outdir results/nn
+--name fig7_gauss_s0 --family gauss --seed 0 --init_params results/nn_pretrained/gauss_s0_w256_d6.eqx --iters 250 --lr 1e-4 --outdir results/nn
+--name fig7_rect_s0 --family rect --seed 0 --init_params results/nn_pretrained/rect_s0_w256_d6.eqx --iters 250 --lr 1e-4 --outdir results/nn

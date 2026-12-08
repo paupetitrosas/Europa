@@ -1,0 +1,57 @@
+
+G1 h at 60 MA (gate: 18.3 +- 0.05 mm, this code 18.04 mm): paper's own statements differ by more than the tolerance
+   P2 text: h = 18.3 mm.  P2 power law I^0.529: 17.88 mm.
+   P2 says h and rho0 scale identically and prints rho0 = 4.1 mg/cc: h = 18.00-18.44 mm.
+   This code: h = 18.04 mm, rho0 = 4.06 mg/cc (prints as 4.1).
+   test: this code's h lies inside the range implied by the printed rho0: True
+   The four other 60 MA values the gate checks (AR, E_pre, rho0, Bz0) reproduce.
+
+G2 fitted and derived exponents: fit range: the paper fits over 15-60 MA, the gate assumed 20-60 MA
+   printed: R_out 0.381  R_in 0.206  E_pre 2.529  rho0 0.529  Bz0 0.647
+   41 log-spaced points, 20-60 MA (the gate's assumption)   R_out 0.382  R_in 0.197  E_pre 2.536  rho0 0.536  Bz0 0.678   max |diff| 0.031
+   41 linear points, 20-60 MA                               R_out 0.383  R_in 0.192  E_pre 2.539  rho0 0.539  Bz0 0.693   max |diff| 0.046
+   41 linear points, 15-60 MA (the range of P2's figure)    R_out 0.381  R_in 0.205  E_pre 2.530  rho0 0.530  Bz0 0.649   max |diff| 0.002
+   test: the 15-60 MA fit reproduces all five printed exponents to 0.005: True
+   test: the gate's derived-exponent formulas applied to the printed primaries give the printed derived exponents to 0.011 (max |diff| 0.008): True
+   So the derived-exponent failures follow from the fit range alone.
+
+G3 Paper I Table I (19 of 25 entries reproduce; the six that do not): 5 of 6 accounted for, 1 unexplained
+   x_e pre         printed 0.28   gate computed 0.2687: gate input was rounded
+                   Table II says T_pre is computed from Eq. (energy:T_preheat): 0.0615 keV, not 0.06. With it x_e = 0.2787
+                   test passes: True
+   Ups_alpha stag  printed 0.07   gate computed 0.04386: paper's table is not self-consistent
+                   with Table II's T = 2.7 keV: 0.0439; with T = 3.2 keV: 0.0702. Ups_rad and Ups_c reproduce only with 2.7 keV (0.228, 1.08; with 3.2 keV they would be 0.210, 1.28)
+                   test passes: True
+   Ups_end pre     printed 0.06   gate computed 0.05488: formula coefficient printed to one significant figure
+                   Eq. (energy:Upsilon_end) prints the coefficient as 0.05, i.e. 0.045-0.055: value range 0.0494-0.0604; the printed 0.06 needs >= 0.055
+                   test passes: True
+   Ups_end stag    printed 0.11   gate computed 0.1039: formula coefficient printed to one significant figure
+                   Eq. (energy:Upsilon_end) prints the coefficient as 0.05, i.e. 0.045-0.055: value range 0.0935-0.1143; the printed 0.11 needs >= 0.105
+                   test passes: True
+   x_alpha         printed 0.32   gate computed 0.3277: inherits the 2% difference in R/gyroradius
+                   from the printed R/ell = 0.05 and R/gyroradius = 1.48: 0.3162. This code's R/gyroradius is 1.509 from B R = 40 T cm (B is 'only approximate', Table II caption); 1.48 corresponds to 39.2 T cm
+                   test passes: True
+   Phi             printed 0.014  gate computed 0.01489: UNEXPLAINED (6% high)
+                   with the unrounded liner mass (0.1388 g/cm) Phi = 0.01481; the printed 0.014 needs E_pre <= 1.175 kJ where P1 prints 'E_pre ~ 1.2 kJ'. The same unrounded mass gives Pi = 5.554 (printed 5.55)
+                   test passes: False
+
+G6a reactivity coefficients (the first run failed; passes since the amendment): two coefficients are misprinted in P1; the gate's own 5 keV reference was also wrong
+   T (keV)   Bosch-Hale    P1 form, source coeffs / BH   P1 form, printed coeffs / BH   power law / BH
+      0.2   1.2540e-26   1.00005                      1.00012                        5.34e+03
+      0.5   5.6966e-23   1.00003                      1.00041                            37.2
+        1   6.8569e-21   1.00003                      1.00129                            4.21
+        2   2.9774e-19   1.00002                      1.00423                            1.32
+        3   1.8670e-18   1.00002                      1.00812                           0.974
+        5   1.3658e-17   1.00001                      1.01599                           0.913
+        8   6.2224e-17   1.00001                      1.02304                            1.18
+       10   1.1362e-16   1.00001                      1.02426                             1.5
+       20   4.3302e-16   1.00000                      1.01544                            5.36
+   P1 prints C3 = 65.189e-3 and C4 = 4.6054e-3; its cited source has 75.189e-3 and 4.6064e-3 (see maglif_similarity.py).
+   test: with the source coefficients the P1 form matches Bosch-Hale to 1e-4 (max 4.6e-05): True
+   test: with the printed coefficients it does not (max 2.4e-02): True
+   Below 3 keV, where audit.py uses it, the printed form is at most 0.8% high.
+
+G6b power law 2.89e-20 T^3.77 against the full reactivity, 2-8 keV (gate: 15%): the power law is this coarse; the gate's tolerance was set without checking it
+   power law / Bosch-Hale at 2..8 keV: 1.324 0.974 0.900 0.913 0.971 1.061 1.179
+   range 0.90 to 1.32: no error in this code is involved, and the check fails as declared.
+   audit.py uses the full reactivity for yields; the power-law column is printed beside it for comparison.

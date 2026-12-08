@@ -1,0 +1,8 @@
+d/dx min(0,x) at 0 in JAX: 0.5  smooth form at 0: 0.5
+eps 1e-20: mean (g_AD_smooth - g_AD_cond)^2 = 3.701e-10   rms g = 1.615e-03
+eps 1e-16: mean (g_AD_smooth - g_AD_cond)^2 = 3.711e-10   rms g = 1.615e-03
+eps 1e-14: mean (g_AD_smooth - g_AD_cond)^2 = 3.711e-10   rms g = 1.615e-03
+cond          mean (FD+ - AD)^2 6.63e-08  (FD- - AD)^2 1.83e-08  (central - AD)^2 6.79e-09
+smooth 1e-20  mean (FD+ - AD)^2 2.78e-08  (FD- - AD)^2 1.09e-08  (central - AD)^2 1.22e-09
+smooth 1e-16  mean (FD+ - AD)^2 1.69e-10  (FD- - AD)^2 1.06e-10  (central - AD)^2 2.02e-12
+smooth 1e-14  mean (FD+ - AD)^2 2.07e-12  (FD- - AD)^2 1.43e-12  (central - AD)^2 5.49e-14

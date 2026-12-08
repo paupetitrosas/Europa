@@ -1,0 +1,110 @@
+
+## 1. PRESCRIBED inputs, rise time fixed at 100 ns (gamma = 2.25, C = 1.43%)
+
+| I (MA) | R_out (mm) | wall (um) | AR | m (mg/cm) | h (mm) | rho0 (mg/cc) | Bz0 (T) | E_pre (J) | T_pre (eV) | phi0 (MV) | L (nH) |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 60 | 4.25 | 1.37e+03 | 3.1 | 570 | 18 | 4.06 | 29.7 | 3.41e+04 | 156 | 43.3 | 26.3 |
+| 20 | 2.79 | 465 | 6 | 139 | 10 | 2.25 | 14 | 2.1e+03 | 47.8 | 8 | 14.6 |
+| 10 | 2.16 | 239 | 9.06 | 56.9 | 7.15 | 1.61 | 10.4 | 375 | 24.4 | 2.86 | 10.4 |
+| 7 | 1.9 | 170 | 11.2 | 36 | 6.05 | 1.36 | 9.25 | 156 | 17.5 | 1.69 | 8.82 |
+| 4 | 1.55 | 100 | 15.5 | 17.5 | 4.68 | 1.05 | 7.86 | 39.3 | 10.5 | 0.749 | 6.82 |
+| 2 | 1.21 | 52 | 23.3 | 7.19 | 3.43 | 0.771 | 6.63 | 7.2 | 5.62 | 0.274 | 5 |
+| 1 | 0.944 | 27.2 | 34.8 | 2.95 | 2.52 | 0.568 | 5.73 | 1.32 | 3.05 | 0.101 | 3.68 |
+
+## 2. Invariants: ratio to anchor (1 = conserved)
+
+| I (MA) | Pi | Psi | Phi | Ups_rad | Ups_c | Ups_end | Lambda | Sigma | Ups_alpha | x_e |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 60 | 0.945 | 1.03 | 0.945 | 1 | 1 | 1 | 0.431 | 0.726 | 47.4 | 6.92 |
+| 20 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| 10 | 1.01 | 0.992 | 1.01 | 1 | 1 | 1 | 1.66 | 1.55 | 0.111 | 0.381 |
+| 7 | 1.02 | 0.99 | 1.02 | 1 | 1 | 1 | 2.16 | 2.01 | 0.0373 | 0.242 |
+| 4 | 1.02 | 0.987 | 1.02 | 1 | 1 | 1 | 3.23 | 3.15 | 0.00697 | 0.123 |
+| 2 | 1.03 | 0.986 | 1.03 | 1 | 1 | 1 | 5.32 | 5.71 | 0.000911 | 0.0557 |
+| 1 | 1.03 | 0.985 | 1.03 | 1 | 1 | 1 | 8.73 | 10.7 | 0.000123 | 0.0261 |
+
+## 3. ADDED: drive, liner state, field diffusion
+
+| I (MA) | p_mag (Mbar) | B_theta (T) | I/2piR (MA/cm) | model rho / solid | wall / skin depth | ionisation / E_pre | x_e at preheat | x_e stag (z3289-ref.) |
+|---|---|---|---|---|---|---|---|---|
+| 60 | 31.7 | 2.82e+03 | 22.5 | 3.57 | 25.6 | 0.0291 | 0.514 | 401 |
+| 20 | 8.18 | 1.43e+03 | 11.4 | 1.76 | 8.69 | 0.0948 | 0.0743 | 58 |
+| 10 | 3.4 | 925 | 7.36 | 1.12 | 4.46 | 0.186 | 0.0283 | 22.1 |
+| 7 | 2.16 | 737 | 5.86 | 0.882 | 3.17 | 0.259 | 0.018 | 14 |
+| 4 | 1.06 | 515 | 4.1 | 0.608 | 1.87 | 0.433 | 0.00914 | 7.13 |
+| 2 | 0.435 | 331 | 2.63 | 0.383 | 0.972 | 0.807 | 0.00414 | 3.23 |
+| 1 | 0.179 | 212 | 1.69 | 0.241 | 0.507 | 1.49 | 0.00194 | 1.51 |
+
+skin depth sqrt(eta t/mu0) = 53.5 um for eta = 36 nOhm m, t = 100 ns;  Bohm-model validity needs x_e > 47.9
+
+## 4. PROJECTED no-alpha stagnation (anchor: 2D clean HYDRA at 20 MA)
+
+| I (MA) | p ratio | T_stag (keV) | BR ratio | DT yield (J) | DT neutrons | yield ratio, full reactivity | yield ratio, I^5.99 |
+|---|---|---|---|---|---|---|---|
+| 60 | 5.87 | 9.44 | 2.63 | 4.7e+06 | 1.67e+18 | 546 | 721 |
+| 20 | 1 | 2.9 | 1 | 8.6e+03 | 3.05e+15 | 1 | 1 |
+| 10 | 0.365 | 1.48 | 0.617 | 86.2 | 3.06e+13 | 0.01 | 0.0157 |
+| 7 | 0.221 | 1.06 | 0.492 | 6.39 | 2.27e+12 | 0.000743 | 0.00186 |
+| 4 | 0.103 | 0.635 | 0.351 | 0.0724 | 2.57e+10 | 8.42e-06 | 6.5e-05 |
+| 2 | 0.0403 | 0.341 | 0.236 | 0.000124 | 4.41e+07 | 1.45e-08 | 1.02e-06 |
+| 1 | 0.0161 | 0.185 | 0.161 | 7.01e-08 | 2.48e+04 | 8.15e-12 | 1.61e-08 |
+
+## 5. Currents (MA) at which each breakdown sets in, for three liner gammas
+
+| quantity | gamma=1.923 | gamma=2.25 | gamma=2.75 |
+|---|---|---|---|
+| I_model_density_equals_solid | 8.83 | 8.47 | 8.09 |
+| I_wall_equals_skin | 2.57 | 2.06 | 1.58 |
+| I_wall_equals_3skin | 7.36 | 6.6 | 5.78 |
+| I_Tstag_1keV | 7.03 | 6.57 | 6.08 |
+| I_Tpre_13p6eV | 5.76 | 5.33 | 4.87 |
+| I_1e9_DT_neutrons | 3.02 | 2.77 | 2.52 |
+| xe_ratio_at_10MA | 0.325 | 0.381 | 0.447 |
+| xe_ratio_at_4MA | 0.0903 | 0.123 | 0.168 |
+
+## 6. Varying the rise time as well (last three rows: t_phi proportional to I)
+
+| I (MA) | t_phi (ns) | R_out (mm) | AR | h (mm) | rho0 (mg/cc) | Bz0 (T) | E_pre (J) | p_mag (Mbar) | Lambda | T_stag (keV) | x_e ratio | wall/skin | phi0 (MV) |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 4 | 200 | 2.42 | 23.3 | 8.63 | 0.485 | 5.24 | 72.5 | 0.433 | 5.3 | 0.54 | 0.139 | 1.37 | 0.69 |
+| 4 | 100 | 1.55 | 15.5 | 4.68 | 1.05 | 7.86 | 39.3 | 1.06 | 3.23 | 0.635 | 0.123 | 1.87 | 0.749 |
+| 4 | 50 | 0.994 | 10.3 | 2.56 | 2.3 | 12.3 | 21.5 | 2.58 | 1.97 | 0.76 | 0.115 | 2.56 | 0.819 |
+| 4 | 25 | 0.637 | 6.73 | 1.42 | 5.12 | 20.8 | 11.9 | 6.28 | 1.2 | 0.938 | 0.12 | 3.54 | 0.91 |
+| 10 | 50 | 1.39 | 5.91 | 4 | 3.6 | 18.3 | 210 | 8.3 | 1.01 | 1.85 | 0.416 | 6.2 | 3.2 |
+| 4 | 20 | 0.552 | 5.85 | 1.18 | 6.65 | 25.3 | 9.93 | 8.37 | 1.02 | 1.01 | 0.126 | 3.94 | 0.946 |
+| 2 | 10 | 0.275 | 5.83 | 0.47 | 10.6 | 32.1 | 0.987 | 8.39 | 1.03 | 0.641 | 0.0507 | 2.79 | 0.376 |
+
+## 7. Size floor for a Pi-conserving liner at the anchor's drive pressure (8.18 Mbar; the 60 MA design has 31.7)
+
+  p_mag_anchor_Mbar                    8.18
+  p_mag_60MA_Mbar                      31.7
+  Be_solid_rod                         11.1
+  Be_AR2                               12.8
+  Be_AR6                               20
+  Au_solid_rod                         3.43
+  Be_solid_50ns                        5.53
+  t_phi_needed_at_4MA_Be_AR2_ns        31.3
+
+## 8. Example: 4 MA on a 1 mm radius liner (not similarity-scaled)
+
+  p_mag_Mbar                   2.55
+  B_theta_T                    800
+  frac_of_anchor               0.311
+  frac_of_60MA                 0.0802
+  J_lin_MA_cm                  6.37
+  m_hat_for_Pi_mg_cm           43.2
+  R_in_mm                      0.509
+  AR_for_Pi                    2.04
+  Psi_ratio                    0.246
+  Pi_ratio_if_AR6              2.42
+  similarity_R_out_mm          1.55
+  similarity_p_mag_Mbar        1.06
+
+## 9. Sensitivity at 4 MA
+
+  gamma=1.923, C=paper     AR=19.3  wall_um=84.8  T_stag_keV=0.582  p_mag_Mbar=0.951  xe_ratio=0.0903  Bz0_T=6.3
+  gamma=1.923, C=0         AR=19.8  wall_um=83.7  T_stag_keV=0.572  p_mag_Mbar=0.929  xe_ratio=0.085  Bz0_T=6.04
+  gamma=2.25, C=paper      AR=15.5  wall_um=100  T_stag_keV=0.635  p_mag_Mbar=1.06  xe_ratio=0.123  Bz0_T=7.86
+  gamma=2.25, C=0          AR=15.9  wall_um=98.7  T_stag_keV=0.624  p_mag_Mbar=1.03  xe_ratio=0.116  Bz0_T=7.52
+  gamma=2.75, C=paper      AR=12.6  wall_um=117  T_stag_keV=0.695  p_mag_Mbar=1.17  xe_ratio=0.168  Bz0_T=9.84
+  gamma=2.75, C=0          AR=12.9  wall_um=116  T_stag_keV=0.683  p_mag_Mbar=1.14  xe_ratio=0.158  Bz0_T=9.41

@@ -1,0 +1,4 @@
+--name fig9_pulse1 --family gauss --seed 0 --init_params results/nn/fig7_gauss_s0_params_i0249.eqx --iters 300 --lr 1e-4 --decay_steps 300 --lam_ramp 0.1 10 100 --save_params 0 --outdir results/nn
+--name fig9_pulse2 --family gauss --seed 0 --init_params results/nn/fig7_gauss_s0_params_i0224.eqx --iters 300 --lr 1e-4 --decay_steps 300 --lam_ramp 0.1 10 100 --save_params 0 --outdir results/nn
+--name fig9_pulse3 --family picket --seed 0 --init_params results/nn/fig7_picket_s0_params_i0249.eqx --iters 300 --lr 1e-4 --decay_steps 300 --lam_ramp 0.1 10 100 --save_params 0 --outdir results/nn
+--name fig9_pulse4 --family rect --seed 0 --init_params results/nn/fig7_rect_s0_params_i0249.eqx --iters 300 --lr 1e-4 --decay_steps 300 --lam_ramp 0.1 10 100 --save_params 0 --outdir results/nn

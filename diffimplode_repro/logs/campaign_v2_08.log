@@ -1,0 +1,17 @@
+target 8: R_out = 513.2 um, M_ice = 7.43 ug
+[      8s] stage 1: t_stop 1.74 ns, n_t 11232, budget 250
+   L-BFGS-B: ABNORMAL:  after 215 evals, best chi 0.1674
+   L-BFGS-B: ABNORMAL:  after 17 evals, best chi 0.1674
+   L-BFGS-B: ABNORMAL:  after 17 evals, best chi 0.1674
+[    651s] stage 2: t_stop 1.66 ns, n_t 18785, budget 200
+   L-BFGS-B: ABNORMAL:  after 35 evals, best chi 0.1797
+   L-BFGS-B: ABNORMAL:  after 16 evals, best chi 0.1797
+   L-BFGS-B: ABNORMAL:  after 16 evals, best chi 0.1797
+[   1029s] stage 3: t_stop 1.66 ns, n_t 19172, budget 250
+   L-BFGS-B: ABNORMAL:  after 43 evals, best chi 0.1842
+   L-BFGS-B: ABNORMAL:  after 16 evals, best chi 0.1842
+   L-BFGS-B: ABNORMAL:  after 16 evals, best chi 0.1842
+[   1415s] stage 4: t_stop 1.66 ns, n_t 19172, budget 200
+   L-BFGS-B: ABNORMAL:  after 16 evals, best chi 0.1842
+   L-BFGS-B: ABNORMAL:  after 16 evals, best chi 0.1842
+done: 423 evaluations, best chi 0.1842 at epoch 341

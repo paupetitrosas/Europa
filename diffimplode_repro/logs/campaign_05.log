@@ -1,0 +1,12 @@
+target 5: R_out = 324.9 um, M_ice = 18.72 ug
+[      4s] stage 1: t_stop 1.72 ns, n_t 8000, budget 150
+   L-BFGS-B: CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH after 31 evals, best chi 0.0124
+   L-BFGS-B: STOP: TOTAL NO. OF F,G EVALUATIONS EXCEEDS LIMIT after 120 evals, best chi 0.0149
+[    269s] stage 2: t_stop 1.24 ns, n_t 15582, budget 200
+   L-BFGS-B: CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL after 143 evals, best chi 0.0166
+   L-BFGS-B: CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL after 1 evals, best chi 0.0166
+[    955s] stage 3: t_stop 1.24 ns, n_t 16650, budget 300
+   L-BFGS-B: CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL after 1 evals, best chi 0.0166
+[    985s] stage 4: t_stop 1.24 ns, n_t 16650, budget 350
+   L-BFGS-B: CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL after 1 evals, best chi 0.0166
+done: 297 evaluations, best chi 0.0166 at epoch 294
