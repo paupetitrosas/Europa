@@ -17,9 +17,10 @@ burn-weighted time t_burn:
     P_foot                     power 2 ns * s before t_burn (TW), None if the pulse has not
                                started by then.
 
-Usage: python scripts/summarize_objective_study.py [--plot-only]
+Usage: python scripts/summarize_objective_study.py [--plot-only | --resolution | --timestep]
 Writes results/objective_study/summary.json, results/objective_study/summary.md and
 figures/objective_study_pulses.png. Runs whose files are missing are skipped.
+--resolution and --timestep (after the default run) write resolution.* and timestep.*.
 """
 import json
 import os
@@ -232,6 +233,43 @@ def resolution_tables(out):
     print("\n".join(lines))
 
 
+def timestep():
+    """Check R2 (added after the runs): the fuel energy and chi of the full-scale chi and
+    fuel-energy designs against the cap on the time step, and of the fuel-energy design with
+    the spike in its first knot removed (theta[0] set to theta[1]; the pulse is otherwise
+    the same up to the 0.1% change of its time axis that keeps the energy at 25 kJ).
+    Writes results/objective_study/timestep.json and timestep.md."""
+    summ = json.load(open(os.path.join(S.OUT, "summary.json")))["designs"]
+    res = json.load(open(os.path.join(S.OUT, "resolution.json")))["designs"]
+    load = lambda name: np.load(os.path.join(S.OUT, name))["theta"]
+    no_spike = load("egas_full_stage4.npz").copy()
+    no_spike[0] = no_spike[1]
+    cases = [("χ", load("chi_full_stage4.npz"), summ["chi_full"]["t_stop"], 1),
+             ("fuel energy", load("egas_full_stage4.npz"), summ["egas_full"]["t_stop"], 1),
+             ("fuel energy, first knot set to the second", no_spike, summ["egas_full"]["t_stop"], 1),
+             ("fuel energy (continued at zones × 2)", load("egas_full_refined_stage5.npz"),
+              res["egas_full_refined"]["t_stop"], 2)]
+    caps = [(1.0, 60000), (0.25, 240000), (0.0625, 1000000), (0.015625, 3000000)]
+    rows = []
+    for label, theta, t_stop, mult in cases:
+        first = [float(x) for x in np.asarray(O.scaled_pulse(jnp.asarray(theta), 1.0)[1])[:2]]
+        for cap, n_t in caps:
+            if mult == 2 and cap == 1.0:
+                continue        # the first step fails at twice the zones with a 1 ps cap
+            m = S.evaluate(theta, 1.0, t_stop, n_t=n_t * mult, T0=0.1, n_gas=43 * mult, n_ice=77 * mult,
+                           dt_max=1e-12 * cap)
+            assert m["t_end"] >= t_stop * (1 - 1e-9) and m["n_used"] < n_t * mult, (label, cap, m)
+            rows.append(dict(design=label, zones=mult, cap_ps=cap, first_knots_TW=first, **m))
+            print(label, mult, cap, f"E_gas {m['E_gas']/1e7:.2f} J, chi {m['chi']:.4f}", flush=True)
+    json.dump(rows, open(os.path.join(S.OUT, "timestep.json"), "w"), indent=1)
+    lines = ["Fuel energy and χ at full scale against the cap on the time step.", "",
+             "| design | first two knots (TW) | zones | cap (ps) | fuel energy (J) | χ |", "|---|---|---|---|---|---|"]
+    lines += [f"| {r['design']} | {r['first_knots_TW'][0]:.2f}, {r['first_knots_TW'][1]:.2f} | × {r['zones']} | "
+              f"{r['cap_ps']:g} | {r['E_gas']/1e7:.2f} | {r['chi']:.4f} |" for r in rows]
+    open(os.path.join(S.OUT, "timestep.md"), "w").write("\n".join(lines) + "\n")
+    print("\n".join(lines))
+
+
 def plot(out):
     """Power against time before the burn-weighted time, on linear (top) and logarithmic
     (bottom) axes. Each line ends at t_stop, the end of the simulation."""
@@ -293,5 +331,7 @@ if __name__ == "__main__":
         plot(json.load(open(os.path.join(S.OUT, "summary.json"))))
     elif "--resolution" in sys.argv:
         resolution()
+    elif "--timestep" in sys.argv:
+        timestep()
     else:
         main()
