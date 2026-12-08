@@ -67,6 +67,8 @@ class Config:
     geom: int = 3                # 3 sphere, 2 cylinder (per cm of length), 1 slab (per cm^2).
                                  # initial_grid, the drive and the metrics are spherical only;
                                  # geom != 3 is used by diffimplode/noh.py, which builds its own state
+    r_beam: float = 358e-4       # cm, laser beam radius in the ablation pressure (Eq. 16)
+    p_floor: float = 1e-4        # TW, power offset in the ablation pressure (physics.ablation_pressure)
     block: int = 500             # checkpoint block length
 
     def with_(self, **kw):
@@ -182,7 +184,8 @@ def make_step(cfg: Config, m, pulse):
             dt = jnp.where(t < cfg.t_stop * (1 - 1e-9), cfg.t_stop / cfg.n_t, 0.0)
         dt_safe = jnp.maximum(dt, 1e-30)
 
-        P_ext = ph.ablation_pressure(jnp.interp(t + 0.5 * dt, tk, Pk, right=0.0), cfg.R_out)
+        P_ext = ph.ablation_pressure(jnp.interp(t + 0.5 * dt, tk, Pk, right=0.0), cfg.R_out, r_beam=cfg.r_beam,
+                                      p_floor=cfg.p_floor)
         Pt = Pe + Pi + Pc + q
         dP = jnp.concatenate([Pt[1:] - Pt[:-1], P_ext[None] - Pt[-1:]])
         a = -surface_area(r[1:], cfg.geom) * dP / mnode

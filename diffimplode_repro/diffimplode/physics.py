@@ -192,15 +192,15 @@ def chi_no_alpha(rhoR, Y, M_stag):
     return (rhoR / 1.0) ** 0.61 * (0.12 * Y / 1e16 * 1e-3 / M_stag) ** 0.34
 
 
-def ablation_pressure(power_TW, R0, lam_um=0.351, r_beam=358e-4):
+def ablation_pressure(power_TW, R0, lam_um=0.351, r_beam=358e-4, p_floor=1e-4):
     """Eqs. 1 and 16: laser power (TW) -> ablation pressure (dyn/cm^2).
 
     A0 is the initial target surface area 4 pi R0^2 (see README for why).
-    A small power offset keeps d(P^(2/3))/dP finite at zero power.
+    A small power offset, p_floor (TW), keeps d(P^(2/3))/dP finite at zero power.
     """
     A0 = 4 * np.pi * R0**2
     A_beam = np.pi * r_beam**2
     from scipy.special import erf
-    I15 = (power_TW + 1e-4) * 1e12 * 1e7 / A0 / 1e22 * erf(A0 / A_beam)   # W/cm^2 / 1e15
-    I15_floor = 1e-4 * 1e19 / A0 / 1e22 * erf(A0 / A_beam)
+    I15 = (power_TW + p_floor) * 1e12 * 1e7 / A0 / 1e22 * erf(A0 / A_beam)   # W/cm^2 / 1e15
+    I15_floor = p_floor * 1e19 / A0 / 1e22 * erf(A0 / A_beam)
     return 40.0 * MBAR * ((I15 / lam_um) ** (2.0 / 3.0) - (I15_floor / lam_um) ** (2.0 / 3.0))
