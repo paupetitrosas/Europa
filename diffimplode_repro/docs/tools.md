@@ -77,6 +77,44 @@ per target. The GPU is used only for pretraining.
   the saved θ. For the best design of the current campaign (target 14), 0.6591 was logged
   and 0.6591 recomputed (`logs/make_figures/plot_fig5.log`).
 
+**`diffimplode.objectives`**
+- *What:* `metrics_ext(cfg, pulse)` returns the outputs of `implosion.metrics` and four
+  extremes over the run: the largest internal energy of the gas fill (`E_gas`), the largest
+  total areal density (`rhoR_max`), the convergence ratio of the gas–ice interface (`CR`)
+  and the largest inward mass-averaged speed of the ice (`v_imp`). `scaled_config` and
+  `scaled_pulse` scale a target and a pulse by a length factor s (radii and times × s,
+  mass × s³, power × s²). `score` divides an objective by its value for a reference design.
+- *When:* an objective other than χ, or a target at another scale.
+- *Output:* CGS units. The extremes are taken over the steps up to `t_stop`, so a `t_stop`
+  before the extreme cuts it off: rerun with a later `t_stop` and compare.
+- *Checks:* `tests/test_objectives.py`. The shared outputs equal those of
+  `implosion.metrics`. Without conduction, equilibration and bremsstrahlung, a target and
+  pulse scaled by s = 0.5 give the same CR and speed and ρR × s, E_gas × s³, Y × s⁴ to
+  1e-8; the test fails when the beam radius or the power offset is left unscaled. The
+  gradients of `E_gas`, `rhoR_max` and `CR` agree with finite differences along the
+  gradient to 1%.
+
+**`scripts/objective_study.py`, `summarize_objective_study.py`**
+- *What:* the optimiser and stage schedule of `campaign_bounded.py` with the maximised
+  quantity as an argument (`chi`, `egas`, `rhor`) and the target at full scale or at one
+  tenth of the laser energy. `run ... --refine 2` continues a finished run with twice the
+  zones. The second script re-evaluates the final designs, scores each on all three
+  objectives, repeats the evaluation with up to eight times the zones (`--resolution`) and
+  with smaller caps on the time step (`--timestep`), and draws
+  `figures/objective_study_pulses.png`.
+- *When:* [objective-study.md](objective-study.md). To add an objective, add its metric to
+  `objectives.metrics_ext` and its score to `objectives.score`.
+- *Output:* `results/objective_study/`: a JSON line per evaluation, the design at the end
+  of each stage, `summary.md`, `resolution.md` and `timestep.md`. The part of a pulse after `t_stop` is
+  not simulated; `summarize_objective_study.py` reports how much of the energy it holds.
+- *Checks:* the questions, predictions and pass criteria are in the header of
+  `objective_study.py`, written before the first optimisation run. The χ run at full
+  scale reproduces the campaign's χ for the same target (0.5803). **A design optimised
+  with 43 + 77 zones must be re-scored with more zones before its gain is quoted**: the
+  fuel-energy design's gain over the χ design at full scale was 12% as optimised and is
+  −1.3% with eight times the zones. A pulse whose first knot is at high power also needs a
+  cap on the time step below the default 1 ps.
+
 **`scripts/gap_diagnosis.py`, `gap_adjoint_check.py`, `gap_campaign.py`**
 - *What:* one-knob runs of the paper's best pulse (`gap_diagnosis.py <variant>`), an
   exact-adjoint check against finite differences, and a wrapper that runs

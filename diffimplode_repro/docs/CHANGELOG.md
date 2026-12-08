@@ -2,6 +2,19 @@
 
 Part of [diffimplode_repro](../README.md). Newest first.
 
+- Pulse design for objectives other than χ ([objective-study.md](objective-study.md)).
+  - Added `diffimplode/objectives.py`, `tests/test_objectives.py` (5 tests),
+    `scripts/objective_study.py` and `scripts/summarize_objective_study.py`, with outputs
+    in `results/objective_study/`, `logs/objective_study/` and
+    `figures/objective_study_pulses.png`.
+  - `implosion.Config` gained `r_beam` and `p_floor`, and `physics.ablation_pressure` a
+    `p_floor` argument, so that the drive can be scaled with the target. The defaults are
+    the former constants, and χ of the campaign's design for the Fig. 5 target is the same
+    to all 16 digits before and after.
+  - No existing result, figure or default changed. The study measured two properties of
+    the solver that apply to the existing results as well: χ of that design rises from
+    0.580 to 0.640 between 120 and 960 zones, and a pulse that starts at high power is
+    integrated inaccurately with the default 1 ps cap on the time step.
 - Fig. 2 scan of viscosity coefficients, time integrators and perturbation
   distributions ([item 14](deviations.md), last bullet).
   - Added `scripts/fig2_integrator_scan.py` and `scripts/plot_fig2_integrators.py`, with

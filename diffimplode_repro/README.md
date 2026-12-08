@@ -132,7 +132,7 @@ Fig. 2: AD–FD gradient error against Δt, medians and interquartile bands over
 
 ## How it was checked
 
-- **Known answers** (`pytest tests/`, 29 tests). Sod's problem against the exact Riemann
+- **Known answers** (`pytest tests/`, 34 tests). Sod's problem against the exact Riemann
   solution (Toro's star state to 2e-5, ExactPack to 1e-9). Noh's problem in slab, cylinder
   and sphere: the slab meets the 2% plateau / 1% shock-position bar at N = 400; both
   viscosity forms meet it in the cylinder and the sphere only at N = 800 and 1600
@@ -162,6 +162,22 @@ All 16 are in [docs/deviations.md](docs/deviations.md).
 - [Item 15](docs/deviations.md): the ion heat flux is not flux-limited, a choice made to match the hot spot of Fig. 5.
 - [Item 16](docs/deviations.md): the simulated ice mass is the 9.02 µg of Fig. 5's zoning, not the text's 7.76 µg stagnated mass.
 
+## Beyond the paper: other objectives
+
+The paper's optimiser was also run on the Fig. 5 target with two other objectives, the
+energy of the gas fill and the peak areal density, at 25 kJ and at 2.5 kJ of laser energy
+([docs/objective-study.md](docs/objective-study.md)). The areal-density pulse reaches
+43–54% more peak ρR than the χ-optimal pulse at 25 kJ and loses 75% of χ. The fuel-energy
+pulse gains about 6% in fuel energy and loses 58% of χ. With the campaign's 120 zones and
+1 ps cap on the time step the optimiser first reported a fuel-energy gain of 12%; a
+re-evaluation with a smaller time step and more zones removed it, and the 6% comes from an
+optimisation continued with twice the zones.
+
+![Pulses for the three objectives](figures/objective_study_pulses.png)
+
+Laser power against time measured from the burn-weighted time, for pulses optimised for χ,
+fuel energy and areal density (left 25 kJ, right 2.5 kJ; top linear, bottom logarithmic).
+
 ## Install
 
 Linux only. `scripts/make_figures.py` pins each job to CPU cores with `taskset` and reads
@@ -179,7 +195,7 @@ python3.13 -m venv .venv
 ```
 
 ExactPack is not on PyPI; without it the Sod test that compares with it is skipped. The tests
-took 77 s on CPU (29 passed; fresh venv as above). `requirements.txt` installs
+took 73 s on CPU (34 passed; fresh venv as above). `requirements.txt` installs
 CPU-only JAX. The GPU packages listed there as optional are used only for NN pretraining;
 with them installed JAX runs everything on the GPU by default, which is much slower for these
 simulations, so set `JAX_PLATFORMS=cpu` (`make_figures.py`, `launch_campaign.sh` and
@@ -247,9 +263,10 @@ Run times, and why the simulations do not use the GPU: [docs/tools.md](docs/tool
 | `diffimplode/nn_pulse.py` | MLP pulse with Fourier features (Eqs. 20–25), pretraining families, pretraining |
 | `diffimplode/reference.py` | Gopalaswamy / Nuckolls pulse shapes (Eqs. 18–19) and their fit |
 | `diffimplode/noh.py` | Noh's converging-shock problem through the implosion hydro step (slab, cylinder, sphere), with its exact solution |
+| `diffimplode/objectives.py`, `scripts/objective_study.py`, `scripts/summarize_objective_study.py`, `results/objective_study/` | pulse design for fuel energy and areal density instead of χ, at two scales ([docs/objective-study.md](docs/objective-study.md)) |
 | `diffimplode/scan.py` | checkpointed `lax.scan` (the adjoint memory strategy of Fig. 1) |
 | `scripts/` | `make_figures.py` (regenerates any subset of the figures), one driver per figure, plotting |
-| `tests/` | known-answer tests (`pytest tests/`; 29 tests, 77 s on CPU, see [Install](#install)) |
+| `tests/` | known-answer tests (`pytest tests/`; 34 tests, 73 s on CPU, see [Install](#install)) |
 | `results/`, `figures/`, `logs/` | outputs |
 | `figures/fig2_comparison.png`, `figures/fig2_euler_comparison.png`, `scripts/plot_fig2_comparison.py`, `scripts/plot_fig2_integrators.py`, `scripts/fig2_probe.py`, `scripts/fig2_tie_check.py`, `scripts/fig2_integrator_scan.py`, `results/fig2_probe/` | Fig. 2 against the paper's curves, and the probes of the settings its Fig. 2 does not state ([item 14](docs/deviations.md)) |
 | `docs/` | [results-detail.md](docs/results-detail.md) (notes per figure), [deviations.md](docs/deviations.md) (items 1–16), [diagnostics.md](docs/diagnostics.md) (the gap in Figs. 4–5), [tools.md](docs/tools.md) (what each module and script is for; run times), [CHANGELOG.md](docs/CHANGELOG.md) |
