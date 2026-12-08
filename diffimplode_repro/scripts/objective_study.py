@@ -52,6 +52,8 @@ campaign's initial ramp pulse.
 Usage (from diffimplode_repro/):
   python scripts/objective_study.py reference
   python scripts/objective_study.py run OBJECTIVE SCALE [--init ramp|flat] [--max_evals N]
+  python scripts/objective_study.py run OBJECTIVE SCALE --refine 2     (added after the runs:
+      one more stage from the stage-4 design with twice the zones; see docs/objective-study.md)
 Outputs: results/objective_study/<objective>_<scale>[_flat].jsonl (one line per function
 evaluation), ..._theta.npz (best design), ..._stageN.npz.
 A restarted run appends to an existing .jsonl: move the old one aside first.
@@ -108,12 +110,26 @@ def reference():
     json.dump(ref, open(REF_JSON, "w"), indent=1)
 
 
-def run(objective, scale, init, max_evals):
+def run(objective, scale, init, max_evals, refine=0, refine_evals=200):
+    """Four-stage optimisation from `init`. With refine = k > 0, one further stage instead:
+    it starts from this run's stage-4 design and uses k times as many zones and the cap on
+    the time step divided by k^2 (tag <objective>_<scale>_refined, saved as stage 5). The
+    reference values are then those of the reference design at the same resolution."""
     s = SCALES[scale]
     allref = json.load(open(REF_JSON))
     ref, C0 = allref[scale], allref["full"]["chi"]
     factor = C0 / ref[KEY[objective]]            # exactly 1.0 for chi at full scale
     tag = f"{objective}_{scale}" + ("" if init == "ramp" else f"_{init}")
+    stages, stage0 = STAGES, 0
+    if refine:
+        start = np.load(os.path.join(OUT, tag + "_stage4.npz"))["theta"]
+        stages, stage0, tag = [dict(T0=0.1, lam=1e-4, n_gas=43 * refine, n_ice=77 * refine, maxfun=refine_evals,
+                                    dt_max=1e-12 / refine**2, n_cap=60000 * refine**2)], 4, tag + "_refined"
+        d = np.load(REF_THETA)
+        ref = evaluate(d["best_theta"], s, float(d["t_stop"]) * s, n_t=stages[0]["n_cap"], T0=0.1,
+                       n_gas=43 * refine, n_ice=77 * refine, dt_max=1e-12 / refine**2)
+        assert ref["t_end"] >= float(d["t_stop"]) * s * (1 - 1e-9)
+        factor = C0 / ref[KEY[objective]]
     os.makedirs(OUT, exist_ok=True)
     log_path = os.path.join(OUT, tag + ".jsonl")
     theta_path = os.path.join(OUT, tag + "_theta.npz")
@@ -121,6 +137,7 @@ def run(objective, scale, init, max_evals):
           f"factor {factor:.6g}", flush=True)
 
     theta = -1.0 * np.abs(np.linspace(-1, 1, N_THETA)) if init == "ramp" else np.zeros(N_THETA)
+    theta = start if refine else theta
     best = dict(score=-np.inf)
     n_eval = 0
     t_start = time.time()
@@ -139,17 +156,18 @@ def run(objective, scale, init, max_evals):
 
     def plan_stage(st, th):
         """Pick t_stop and n_t for the current design (as campaign_bounded.py, times * s)."""
-        base = base_config(s, T0=st["T0"], n_gas=st["n_gas"], n_ice=st["n_ice"])
+        base = base_config(s, T0=st["T0"], n_gas=st["n_gas"], n_ice=st["n_ice"], dt_max=st.get("dt_max", 1e-12))
+        n_cap = st.get("n_cap", 60000)
         pulse_end = float(O.scaled_pulse(jnp.asarray(th), s)[0][-1])
-        probe = base.with_(t_stop=pulse_end + 1.5e-9 * s, n_t=60000)
+        probe = base.with_(t_stop=pulse_end + 1.5e-9 * s, n_t=n_cap)
         m = jax.jit(lambda t: O.metrics_ext(probe, O.scaled_pulse(t, s)))(jnp.asarray(th))
         t_stop = float(m["t_burn"]) + 0.45e-9 * s
-        probe = base.with_(t_stop=t_stop, n_t=60000)
+        probe = base.with_(t_stop=t_stop, n_t=n_cap)
         m = jax.jit(lambda t: O.metrics_ext(probe, O.scaled_pulse(t, s)))(jnp.asarray(th))
-        n_t = int(min(60000, max(8000, 2.5 * float(m["n_used"]))))
+        n_t = int(min(n_cap, max(8000, 2.5 * float(m["n_used"]))))
         return base.with_(t_stop=t_stop, n_t=n_t)
 
-    for si, st in enumerate(STAGES):
+    for si, st in enumerate(stages, start=stage0):
         budget = st["maxfun"]
         while budget > 0:
             cfg = plan_stage(st, theta)
@@ -218,5 +236,7 @@ if __name__ == "__main__":
     r.add_argument("scale", choices=list(SCALES))
     r.add_argument("--init", default="ramp", choices=["ramp", "flat"])
     r.add_argument("--max_evals", type=int, default=None)
+    r.add_argument("--refine", type=int, default=0, help="continue from stage 4 with this many times the zones")
+    r.add_argument("--refine_evals", type=int, default=200)
     a = ap.parse_args()
-    reference() if a.cmd == "reference" else run(a.objective, a.scale, a.init, a.max_evals)
+    reference() if a.cmd == "reference" else run(a.objective, a.scale, a.init, a.max_evals, a.refine, a.refine_evals)

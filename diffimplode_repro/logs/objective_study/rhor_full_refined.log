@@ -1,0 +1,5 @@
+rhor_full_refined: s = 1.0000, R_out = 400.0 um, M_ice = 9.020 ug, factor 2.03218
+[     11s] stage 5: t_stop 5.037 ns, n_t 87745, budget 120
+   L-BFGS-B: CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH after 101 evals, best score 1.4629
+   L-BFGS-B: STOP: TOTAL NO. OF F,G EVALUATIONS EXCEEDS LIMIT after 45 evals, best score 1.4629
+done: 146 evaluations, best score 1.4629 at epoch 131

@@ -1,0 +1,4 @@
+egas_full_refined: s = 1.0000, R_out = 400.0 um, M_ice = 9.020 ug, factor 3.86379e-10
+[      7s] stage 5: t_stop 1.531 ns, n_t 51585, budget 200
+   L-BFGS-B: STOP: TOTAL NO. OF F,G EVALUATIONS EXCEEDS LIMIT after 201 evals, best score 1.0959
+done: 201 evaluations, best score 1.0959 at epoch 201

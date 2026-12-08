@@ -1,0 +1,6 @@
+chi_full_refined: s = 1.0000, R_out = 400.0 um, M_ice = 9.020 ug, factor 0.95224
+[     13s] stage 5: t_stop 3.573 ns, n_t 97642, budget 120
+   L-BFGS-B: CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH after 70 evals, best score 1.0006
+   L-BFGS-B: CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH after 20 evals, best score 1.0006
+   L-BFGS-B: CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH after 16 evals, best score 1.0006
+done: 106 evaluations, best score 1.0006 at epoch 75
